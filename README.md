@@ -72,7 +72,7 @@ through this showcase.
 ## Credits & Attribution
 
 - Original implementation: Gireesh Kumar Reddy ([original source](https://github.com/gireeshkumarreddy/mwah-lipstick)), adapted with his verbal permission.
-- Adaptation and management: Dilux Lane / Zyberlane.
+- Adaptation and management: Zyberlane.
 - Fonts and imagery remain subject to their original rights; no independent clearance is claimed.
 
 ---
